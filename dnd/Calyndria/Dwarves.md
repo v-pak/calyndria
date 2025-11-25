@@ -1,0 +1,13 @@
+---
+aliases:
+  - dwarves
+  - dwarf
+  - Dwarf
+---
+- Pray to two [[Deities]], [[The God of Work]], [[Ornn]] and [[The Goddess of Rest]], [[Cirelda]]
+	- Ornn is also the god of the forge and machine, worshipped during the work week
+	- Cirelda is the goddess of rest and parties, worshipped on the weekends
+- Dwarves have a mentality of work hard play hard
+- Engineers at heart, highly emphasised by culture
+- Fine arts are rarely appreciated, but practically everyone is a performing artist by night, whether through dance, comedy or song (usually all 3)
+	- 
